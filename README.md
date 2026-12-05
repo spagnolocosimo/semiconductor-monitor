@@ -6,11 +6,11 @@ Deployable static website + GitHub Actions scheduled price updater. Tracks SMH, 
 1. Create a GitHub repository and upload **all files**, preserving `.github/workflows/update.yml` and `data/`.
 2. In repository **Settings → Pages**, choose **Deploy from a branch**, `main` and `/ (root)`. Save.
 3. In **Actions**, open **Update semiconductor monitor**, click **Run workflow** to test the update. Confirm a commit to `data/latest.json` and visit the GitHub Pages URL.
-4. GitHub Actions is scheduled at 20:00 and 21:00 UTC weekdays. `update.py` permits only the matching **22:00 Europe/Amsterdam** run, handling CET/CEST automatically. GitHub scheduled runs can be delayed; this is best-effort, not a precise SLA.
+4. GitHub Actions checks prices at 22:30 Europe/Amsterdam on weekdays, with the XNYS regular-session close and a 20-minute data buffer. The separate ETF-flow checks run at 12:45 and 16:15 on weekdays; a late or absent observation is never treated as zero. GitHub scheduled runs are best-effort.
 5. If automatic commits are blocked, set **Settings → Actions → General → Workflow permissions → Read and write permissions**. Repository branch protections may also prevent commits.
 
 ## Data boundaries
-- Prices: `yfinance`, most recent **completed** US trading session. At 22:00 Amsterdam the NYSE may still be open; no partial session is presented as a close. Weekly closes use Friday-ending resampling.
+- Prices: `yfinance`, most recent **completed** US trading session. Only regular sessions that have passed the close plus the data buffer are eligible. Weekly series use the dated final observed close of each week, with the current week potentially incomplete.
 - ETF flows: **not automatically available from yfinance**. Add source-verified full-week net creation/redemption observations to `data/curated_evidence.json`. Required fields: `ticker`, `window_end` (YYYY-MM-DD), `window_type`=`full_week`, `net_usd_m`, `source`, `verified`: true.
 - Fund trades: add dated sourced records to the same JSON. Required: `date`, `ticker`, `manager`, `action`=`BUY`/`SELL`, `shares`, `source`, `verified`: true. Only mark `net_buying_verified`: true when the manager's net buying for the evaluation window is supported, not merely an isolated buy.
 - SEC 13F: preloaded Appaloosa Q2/Q3 directly checked. Quarterly holdings do **not** reveal trade dates or shorts. Expand with independently verified filings, not secondary guesses.

@@ -1,6 +1,41 @@
 {
   "flows": [
     {
+      "date": "2026-12-01",
+      "ticker": "SOXX",
+      "usd_m": -606.72,
+      "source": "https://www.etf.com/sections/daily-etf-flows/daily-etf-flows-320m-flows-biotech-etf",
+      "quality": "ETF.com dated daily net flow (USD millions); editorially checked against the source table"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "SMH",
+      "usd_m": -291.68,
+      "source": "https://www.etf.com/sections/daily-etf-flows/daily-etf-flows-320m-flows-biotech-etf",
+      "quality": "ETF.com dated daily net flow (USD millions); editorially checked against the source table"
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "SOXX",
+      "usd_m": 2689.95,
+      "source": "https://www.etf.com/sections/daily-etf-flows/daily-etf-flows-outflows-hit-dram",
+      "quality": "ETF.com dated daily net flow (USD millions); editorially checked against the source table"
+    },
+    {
+      "date": "2026-11-16",
+      "ticker": "SOXX",
+      "usd_m": -3159.04,
+      "source": "https://www.etf.com/sections/daily-etf-flows/daily-etf-flows-arkk-top",
+      "quality": "ETF.com dated daily net flow (USD millions); editorially checked against the source table"
+    },
+    {
+      "date": "2026-11-16",
+      "ticker": "SMH",
+      "usd_m": 1727.99,
+      "source": "https://www.etf.com/sections/daily-etf-flows/daily-etf-flows-arkk-top",
+      "quality": "ETF.com dated daily net flow (USD millions); editorially checked against the source table"
+    },
+    {
       "date": "2026-11-10",
       "ticker": "SOXX",
       "usd_m": 3976.38,
