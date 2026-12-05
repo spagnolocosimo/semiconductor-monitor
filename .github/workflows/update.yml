@@ -1,3 +1,4 @@
+# Workflow edit verification on a review branch; schedule unchanged.
 name: Update semiconductor monitor
 on:
   schedule:
