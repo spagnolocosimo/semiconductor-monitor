@@ -1,29 +1,42 @@
-# Workflow edit verification on a review branch; schedule unchanged.
 name: Update semiconductor monitor
 on:
   schedule:
-    - cron: '0 20 * * 1-5'
-    - cron: '0 21 * * 1-5'
+    - cron: '30 22 * * 1-5'
+      timezone: Europe/Amsterdam
+    - cron: '45 12 * * 1-5'
+      timezone: Europe/Amsterdam
+    - cron: '15 16 * * 1-5'
+      timezone: Europe/Amsterdam
   workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [prices, flows, retry-flows]
+        default: prices
 permissions:
   contents: write
+concurrency:
+  group: semiconductor-monitor-data-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      UPDATE_MODE: ${{ inputs.mode || (github.event.schedule == '45 12 * * 1-5' && 'flows') || (github.event.schedule == '15 16 * * 1-5' && 'retry-flows') || 'prices' }}
+      SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      - name: Import ETF.com daily flows
+      - run: python -m unittest discover -s tests
+      - name: Check dated ETF flows
+        if: env.UPDATE_MODE != 'prices'
         run: python refresh_evidence.py
-      - name: Refresh prices and SEC 13F
-        env:
-          SCHEDULE_EVENT: ${{ github.event_name }}
-          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
-          FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+      - name: Refresh selected dataset
         run: python update.py
       - name: Commit new observations
         run: |
