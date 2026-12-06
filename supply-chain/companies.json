@@ -14,7 +14,9 @@
       "lon": -121.95,
       "id": "nvidia",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "AMD",
@@ -27,7 +29,9 @@
       "lon": -121.95,
       "id": "amd",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Intel",
@@ -40,7 +44,9 @@
       "lon": -121.95,
       "id": "intel",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Applied Materials",
@@ -53,7 +59,9 @@
       "lon": -121.95,
       "id": "applied-materials",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Marvell",
@@ -66,7 +74,9 @@
       "lon": -121.95,
       "id": "marvell",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Cadence",
@@ -79,7 +89,9 @@
       "lon": -121.89,
       "id": "cadence",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Broadcom",
@@ -92,7 +104,9 @@
       "lon": -121.89,
       "id": "broadcom",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Lumentum",
@@ -105,7 +119,9 @@
       "lon": -121.89,
       "id": "lumentum",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Synaptics",
@@ -118,7 +134,9 @@
       "lon": -121.89,
       "id": "synaptics",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Credo",
@@ -131,7 +149,9 @@
       "lon": -121.89,
       "id": "credo",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Synopsys",
@@ -144,7 +164,9 @@
       "lon": -122.04,
       "id": "synopsys",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Google",
@@ -157,7 +179,9 @@
       "lon": -122.04,
       "id": "google",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Apple",
@@ -170,7 +194,9 @@
       "lon": -122.03,
       "id": "apple",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Lam Research",
@@ -183,7 +209,9 @@
       "lon": -121.99,
       "id": "lam-research",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Aehr Test Systems",
@@ -196,7 +224,9 @@
       "lon": -121.99,
       "id": "aehr-test-systems",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "KLA",
@@ -209,7 +239,9 @@
       "lon": -121.9,
       "id": "kla",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Qualcomm",
@@ -222,7 +254,9 @@
       "lon": -117.16,
       "id": "qualcomm",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Texas Instruments",
@@ -235,7 +269,9 @@
       "lon": -96.8,
       "id": "texas-instruments",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Cirrus Logic",
@@ -248,7 +284,9 @@
       "lon": -97.74,
       "id": "cirrus-logic",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Silicon Labs",
@@ -261,7 +299,9 @@
       "lon": -97.74,
       "id": "silicon-labs",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Micron",
@@ -274,7 +314,9 @@
       "lon": -116.2,
       "id": "micron",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "GlobalFoundries",
@@ -287,7 +329,9 @@
       "lon": -73.79,
       "id": "globalfoundries",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "onsemi",
@@ -300,7 +344,9 @@
       "lon": -112.07,
       "id": "onsemi",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Microchip Technology",
@@ -313,7 +359,9 @@
       "lon": -111.84,
       "id": "microchip-technology",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Amkor",
@@ -326,7 +374,9 @@
       "lon": -111.94,
       "id": "amkor",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Analog Devices",
@@ -339,7 +389,9 @@
       "lon": -71.17,
       "id": "analog-devices",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Entegris",
@@ -352,7 +404,9 @@
       "lon": -71.27,
       "id": "entegris",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Wolfspeed",
@@ -365,7 +419,9 @@
       "lon": -78.9,
       "id": "wolfspeed",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Qorvo",
@@ -378,7 +434,9 @@
       "lon": -79.79,
       "id": "qorvo",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Skyworks",
@@ -391,7 +449,9 @@
       "lon": -117.83,
       "id": "skyworks",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "MACOM",
@@ -404,7 +464,9 @@
       "lon": -71.32,
       "id": "macom",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Coherent",
@@ -417,7 +479,9 @@
       "lon": -80,
       "id": "coherent",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Air Products",
@@ -430,7 +494,9 @@
       "lon": -75.49,
       "id": "air-products",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Corning",
@@ -443,7 +509,9 @@
       "lon": -77.05,
       "id": "corning",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Teradyne",
@@ -456,7 +524,9 @@
       "lon": -71.08,
       "id": "teradyne",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Amazon",
@@ -469,7 +539,9 @@
       "lon": -122.33,
       "id": "amazon",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Microsoft",
@@ -482,7 +554,9 @@
       "lon": -122.12,
       "id": "microsoft",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "IBM",
@@ -495,7 +569,9 @@
       "lon": -74.01,
       "id": "ibm",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Arrow Electronics",
@@ -508,7 +584,9 @@
       "lon": -104.88,
       "id": "arrow-electronics",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Avnet",
@@ -521,7 +599,9 @@
       "lon": -112.07,
       "id": "avnet",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "ASML",
@@ -533,8 +613,12 @@
       "lat": 51.41,
       "lon": 5.4,
       "id": "asml",
-      "verification_status": "needs_review",
-      "source_url": null
+      "verification_status": "verified",
+      "source_url": "https://www.asml.com/en/contact-us",
+      "map_visible": true,
+      "structural_status": "passed",
+      "last_verified": "2026-12-06",
+      "verification_scope": "Corporate base and company identity; coordinates approximate"
     },
     {
       "name": "NXP",
@@ -547,7 +631,9 @@
       "lon": 5.48,
       "id": "nxp",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "SMART Photonics",
@@ -560,7 +646,9 @@
       "lon": 5.48,
       "id": "smart-photonics",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "ASM International",
@@ -573,7 +661,9 @@
       "lon": 5.22,
       "id": "asm-international",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Besi",
@@ -586,7 +676,9 @@
       "lon": 6.02,
       "id": "besi",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Infineon",
@@ -599,7 +691,9 @@
       "lon": 11.58,
       "id": "infineon",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Siltronic",
@@ -612,7 +706,9 @@
       "lon": 11.58,
       "id": "siltronic",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "SUSS MicroTec",
@@ -625,7 +721,9 @@
       "lon": 11.58,
       "id": "suss-microtec",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "ZEISS SMT",
@@ -638,7 +736,9 @@
       "lon": 10.1,
       "id": "zeiss-smt",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Merck KGaA",
@@ -651,7 +751,9 @@
       "lon": 8.65,
       "id": "merck-kgaa",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "TRUMPF",
@@ -664,7 +766,9 @@
       "lon": 9.07,
       "id": "trumpf",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Bosch",
@@ -677,7 +781,9 @@
       "lon": 9.18,
       "id": "bosch",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Jenoptik",
@@ -690,7 +796,9 @@
       "lon": 11.59,
       "id": "jenoptik",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "SCHOTT",
@@ -703,7 +811,9 @@
       "lon": 8.27,
       "id": "schott",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Air Liquide",
@@ -716,7 +826,9 @@
       "lon": 2.35,
       "id": "air-liquide",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Soitec",
@@ -729,7 +841,9 @@
       "lon": 5.87,
       "id": "soitec",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "STMicroelectronics",
@@ -742,7 +856,9 @@
       "lon": 6.15,
       "id": "stmicroelectronics",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "ams OSRAM",
@@ -755,7 +871,9 @@
       "lon": 15.4,
       "id": "ams-osram",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "EV Group",
@@ -768,7 +886,9 @@
       "lon": 13.44,
       "id": "ev-group",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "AT&S",
@@ -781,7 +901,9 @@
       "lon": 15.09,
       "id": "at-s",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Arm",
@@ -794,7 +916,9 @@
       "lon": 0.12,
       "id": "arm",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "IQE",
@@ -807,7 +931,9 @@
       "lon": -3.18,
       "id": "iqe",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Renishaw",
@@ -820,7 +946,9 @@
       "lon": -2.35,
       "id": "renishaw",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Linde",
@@ -833,7 +961,9 @@
       "lon": -6.26,
       "id": "linde",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "imec",
@@ -846,7 +976,9 @@
       "lon": 4.7,
       "id": "imec",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Picosun",
@@ -859,7 +991,12 @@
       "lon": 24.66,
       "id": "picosun",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-broadens-its-technology-portfolio-specialty",
+      "map_visible": true,
+      "structural_status": "passed",
+      "last_verified": "2026-12-06",
+      "verification_scope": "2022 acquisition and historical Espoo base confirmed; current location requires review",
+      "parent_company": "Applied Materials"
     },
     {
       "name": "Mycronic",
@@ -872,7 +1009,9 @@
       "lon": 18.07,
       "id": "mycronic",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Nordic Semiconductor",
@@ -885,7 +1024,9 @@
       "lon": 10.4,
       "id": "nordic-semiconductor",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Tower Semiconductor",
@@ -898,7 +1039,9 @@
       "lon": 35.24,
       "id": "tower-semiconductor",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Camtek",
@@ -911,7 +1054,9 @@
       "lon": 35.24,
       "id": "camtek",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Nova",
@@ -924,7 +1069,9 @@
       "lon": 34.81,
       "id": "nova",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "CEVA",
@@ -937,7 +1084,9 @@
       "lon": 34.84,
       "id": "ceva",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Tokyo Electron",
@@ -950,7 +1099,9 @@
       "lon": 139.76,
       "id": "tokyo-electron",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Advantest",
@@ -963,7 +1114,9 @@
       "lon": 139.76,
       "id": "advantest",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Renesas",
@@ -976,7 +1129,9 @@
       "lon": 139.76,
       "id": "renesas",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Shin-Etsu Chemical",
@@ -989,7 +1144,9 @@
       "lon": 139.76,
       "id": "shin-etsu-chemical",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "SUMCO",
@@ -1002,7 +1159,9 @@
       "lon": 139.76,
       "id": "sumco",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "JSR",
@@ -1015,7 +1174,9 @@
       "lon": 139.76,
       "id": "jsr",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "HOYA",
@@ -1028,7 +1189,9 @@
       "lon": 139.76,
       "id": "hoya",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Dai Nippon Printing",
@@ -1041,7 +1204,9 @@
       "lon": 139.76,
       "id": "dai-nippon-printing",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "TOPPAN",
@@ -1054,7 +1219,9 @@
       "lon": 139.76,
       "id": "toppan",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Nikon",
@@ -1067,7 +1234,9 @@
       "lon": 139.76,
       "id": "nikon",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Canon",
@@ -1080,7 +1249,9 @@
       "lon": 139.76,
       "id": "canon",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Kioxia",
@@ -1093,7 +1264,9 @@
       "lon": 139.76,
       "id": "kioxia",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Resonac",
@@ -1106,7 +1279,9 @@
       "lon": 139.76,
       "id": "resonac",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Mitsubishi Chemical Group",
@@ -1119,7 +1294,9 @@
       "lon": 139.76,
       "id": "mitsubishi-chemical-group",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "AGC",
@@ -1132,7 +1309,9 @@
       "lon": 139.76,
       "id": "agc",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Fujifilm",
@@ -1145,7 +1324,9 @@
       "lon": 139.76,
       "id": "fujifilm",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Rapidus",
@@ -1158,7 +1339,9 @@
       "lon": 139.76,
       "id": "rapidus",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Disco",
@@ -1171,7 +1354,9 @@
       "lon": 139.76,
       "id": "disco",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Ebara",
@@ -1184,7 +1369,9 @@
       "lon": 139.76,
       "id": "ebara",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Hitachi High-Tech",
@@ -1197,7 +1384,9 @@
       "lon": 139.76,
       "id": "hitachi-high-tech",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Sony Group",
@@ -1210,7 +1399,9 @@
       "lon": 139.76,
       "id": "sony-group",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Tokyo Ohka Kogyo",
@@ -1223,7 +1414,9 @@
       "lon": 139.7,
       "id": "tokyo-ohka-kogyo",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "SCREEN Holdings",
@@ -1236,7 +1429,9 @@
       "lon": 135.77,
       "id": "screen-holdings",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "ROHM",
@@ -1249,7 +1444,9 @@
       "lon": 135.77,
       "id": "rohm",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Kyocera",
@@ -1262,7 +1459,9 @@
       "lon": 135.77,
       "id": "kyocera",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Daikin",
@@ -1275,7 +1474,9 @@
       "lon": 135.5,
       "id": "daikin",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Sumitomo Chemical",
@@ -1288,7 +1489,9 @@
       "lon": 135.5,
       "id": "sumitomo-chemical",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Ibiden",
@@ -1301,7 +1504,9 @@
       "lon": 136.61,
       "id": "ibiden",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Shinko Electric",
@@ -1314,7 +1519,9 @@
       "lon": 138.18,
       "id": "shinko-electric",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "NGK Insulators",
@@ -1327,7 +1534,9 @@
       "lon": 136.91,
       "id": "ngk-insulators",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Fujikura",
@@ -1340,7 +1549,9 @@
       "lon": 140.11,
       "id": "fujikura",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Samsung Electronics",
@@ -1353,7 +1564,9 @@
       "lon": 127.03,
       "id": "samsung-electronics",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "SK hynix",
@@ -1366,7 +1579,9 @@
       "lon": 127.44,
       "id": "sk-hynix",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "DB HiTek",
@@ -1379,7 +1594,9 @@
       "lon": 126.98,
       "id": "db-hitek",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Soulbrain",
@@ -1392,7 +1609,9 @@
       "lon": 126.98,
       "id": "soulbrain",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "SK Siltron",
@@ -1405,7 +1624,9 @@
       "lon": 128.34,
       "id": "sk-siltron",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Samsung Electro-Mechanics",
@@ -1418,7 +1639,9 @@
       "lon": 127.03,
       "id": "samsung-electro-mechanics",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Hanmi Semiconductor",
@@ -1431,7 +1654,9 @@
       "lon": 127.13,
       "id": "hanmi-semiconductor",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "SEMES",
@@ -1444,7 +1669,9 @@
       "lon": 126.83,
       "id": "semes",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "TSMC",
@@ -1456,8 +1683,12 @@
       "lat": 24.81,
       "lon": 120.97,
       "id": "tsmc",
-      "verification_status": "needs_review",
-      "source_url": null
+      "verification_status": "verified",
+      "source_url": "https://www.tsmc.com/english/aboutTSMC/business_contacts",
+      "map_visible": true,
+      "structural_status": "passed",
+      "last_verified": "2026-12-06",
+      "verification_scope": "Corporate base and company identity; coordinates approximate"
     },
     {
       "name": "UMC",
@@ -1470,7 +1701,9 @@
       "lon": 120.97,
       "id": "umc",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "MediaTek",
@@ -1483,7 +1716,9 @@
       "lon": 120.97,
       "id": "mediatek",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Realtek",
@@ -1496,7 +1731,9 @@
       "lon": 120.97,
       "id": "realtek",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Novatek",
@@ -1509,7 +1746,9 @@
       "lon": 120.97,
       "id": "novatek",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Powerchip PSMC",
@@ -1522,7 +1761,9 @@
       "lon": 120.97,
       "id": "powerchip-psmc",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Vanguard VIS",
@@ -1535,7 +1776,9 @@
       "lon": 120.97,
       "id": "vanguard-vis",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Winbond",
@@ -1548,7 +1791,9 @@
       "lon": 120.97,
       "id": "winbond",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Macronix",
@@ -1561,7 +1806,9 @@
       "lon": 120.97,
       "id": "macronix",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "GlobalWafers",
@@ -1574,7 +1821,9 @@
       "lon": 120.97,
       "id": "globalwafers",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "ASE Technology",
@@ -1587,7 +1836,9 @@
       "lon": 120.3,
       "id": "ase-technology",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "SPIL",
@@ -1600,7 +1851,9 @@
       "lon": 120.67,
       "id": "spil",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Unimicron",
@@ -1613,7 +1866,9 @@
       "lon": 121.3,
       "id": "unimicron",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Kinsus",
@@ -1626,7 +1881,9 @@
       "lon": 121.3,
       "id": "kinsus",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "ChipMOS",
@@ -1639,7 +1896,9 @@
       "lon": 121.3,
       "id": "chipmos",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Nanya Technology",
@@ -1652,7 +1911,9 @@
       "lon": 121.46,
       "id": "nanya-technology",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "WPG Holdings",
@@ -1665,7 +1926,9 @@
       "lon": 121.57,
       "id": "wpg-holdings",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "WT Microelectronics",
@@ -1678,7 +1941,9 @@
       "lon": 121.57,
       "id": "wt-microelectronics",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "SMIC",
@@ -1691,7 +1956,9 @@
       "lon": 121.47,
       "id": "smic",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Hua Hong Semiconductor",
@@ -1704,7 +1971,9 @@
       "lon": 121.47,
       "id": "hua-hong-semiconductor",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "AMEC",
@@ -1717,7 +1986,9 @@
       "lon": 121.47,
       "id": "amec",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Shanghai Micro Electronics Equipment",
@@ -1730,7 +2001,9 @@
       "lon": 121.47,
       "id": "shanghai-micro-electronics-equipment",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "NSIG",
@@ -1743,7 +2016,9 @@
       "lon": 121.47,
       "id": "nsig",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Montage Technology",
@@ -1756,7 +2031,9 @@
       "lon": 121.47,
       "id": "montage-technology",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Will Semiconductor",
@@ -1769,7 +2046,9 @@
       "lon": 121.47,
       "id": "will-semiconductor",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "NAURA",
@@ -1782,7 +2061,9 @@
       "lon": 116.4,
       "id": "naura",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Cambricon",
@@ -1795,7 +2076,9 @@
       "lon": 116.4,
       "id": "cambricon",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "GigaDevice",
@@ -1808,7 +2091,9 @@
       "lon": 116.4,
       "id": "gigadevice",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Empyrean Technology",
@@ -1821,7 +2106,9 @@
       "lon": 116.4,
       "id": "empyrean-technology",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Huawei HiSilicon",
@@ -1834,7 +2121,9 @@
       "lon": 114.06,
       "id": "huawei-hisilicon",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "BYD Semiconductor",
@@ -1847,7 +2136,9 @@
       "lon": 114.06,
       "id": "byd-semiconductor",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "YMTC",
@@ -1860,7 +2151,9 @@
       "lon": 114.3,
       "id": "ymtc",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "CXMT",
@@ -1873,7 +2166,9 @@
       "lon": 117.23,
       "id": "cxmt",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "JCET",
@@ -1886,7 +2181,9 @@
       "lon": 120.27,
       "id": "jcet",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Tongfu Microelectronics",
@@ -1899,7 +2196,9 @@
       "lon": 120.89,
       "id": "tongfu-microelectronics",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Huatian Technology",
@@ -1912,7 +2211,9 @@
       "lon": 105.72,
       "id": "huatian-technology",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Piotech",
@@ -1925,7 +2226,9 @@
       "lon": 123.43,
       "id": "piotech",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Silan Microelectronics",
@@ -1938,7 +2241,9 @@
       "lon": 120.15,
       "id": "silan-microelectronics",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Alibaba T-Head",
@@ -1951,7 +2256,9 @@
       "lon": 120.15,
       "id": "alibaba-t-head",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "ASMPT",
@@ -1964,7 +2271,9 @@
       "lon": 114.17,
       "id": "asmpt",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "UTAC",
@@ -1977,7 +2286,9 @@
       "lon": 103.82,
       "id": "utac",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Silicon Box",
@@ -1990,7 +2301,9 @@
       "lon": 103.82,
       "id": "silicon-box",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "AEM",
@@ -2003,7 +2316,9 @@
       "lon": 103.82,
       "id": "aem",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "UMS Integration",
@@ -2016,7 +2331,9 @@
       "lon": 103.82,
       "id": "ums-integration",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Inari Amertron",
@@ -2029,7 +2346,9 @@
       "lon": 100.33,
       "id": "inari-amertron",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "ViTrox",
@@ -2042,7 +2361,9 @@
       "lon": 100.33,
       "id": "vitrox",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Unisem",
@@ -2055,7 +2376,9 @@
       "lon": 101.09,
       "id": "unisem",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Integrated Micro-Electronics",
@@ -2068,7 +2391,9 @@
       "lon": 120.98,
       "id": "integrated-micro-electronics",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Sankalp Semiconductor",
@@ -2081,7 +2406,9 @@
       "lon": 77.59,
       "id": "sankalp-semiconductor",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Tata Elxsi",
@@ -2094,7 +2421,9 @@
       "lon": 77.59,
       "id": "tata-elxsi",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Tata Electronics",
@@ -2107,7 +2436,9 @@
       "lon": 72.88,
       "id": "tata-electronics",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Ranovus",
@@ -2120,7 +2451,9 @@
       "lon": -75.7,
       "id": "ranovus",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "5N Plus",
@@ -2133,7 +2466,9 @@
       "lon": -73.57,
       "id": "5n-plus",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     },
     {
       "name": "Silicon Quantum Computing",
@@ -2146,7 +2481,10 @@
       "lon": 151.21,
       "id": "silicon-quantum-computing",
       "verification_status": "needs_review",
-      "source_url": null
+      "source_url": null,
+      "map_visible": true,
+      "structural_status": "passed"
     }
-  ]
+  ],
+  "review_note": "All records structurally validated and eligible for display as a curated directory; unverified records remain provisional. Corporate groups and subsidiaries may both appear; counts are entries, not independent groups."
 }
