@@ -1,5 +1,5 @@
 {
-  "generated_at_amsterdam": "2026-12-07 15:00 CET",
+  "generated_at_amsterdam": "2026-12-07 15:18 CET",
   "price_as_of": "2026-12-04",
   "price_fresh": true,
   "signal": "RED",
@@ -8774,7 +8774,7 @@
   "source_note": "Market prices Yahoo Finance; flows ETF.com; dated ARK events third-party; SEC holdings directly parsed when available.",
   "price_target": "2026-12-04",
   "price_missing": [],
-  "price_checked_at": "2026-12-07T14:00:48.543169+00:00",
+  "price_checked_at": "2026-12-07T14:18:29.962314+00:00",
   "regular_close_utc": "2026-12-04T21:00:00+00:00",
   "flow_last_checked_at": "2026-12-07T14:13:43.382128+00:00",
   "flow_target": "2026-12-04",
