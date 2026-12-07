@@ -8775,5 +8775,11 @@
   "price_target": "2026-12-04",
   "price_missing": [],
   "price_checked_at": "2026-12-07T14:00:48.543169+00:00",
-  "regular_close_utc": "2026-12-04T21:00:00+00:00"
+  "regular_close_utc": "2026-12-04T21:00:00+00:00",
+  "flow_last_checked_at": "2026-12-07T14:05:12.337060+00:00",
+  "flow_target": "2026-12-04",
+  "flow_status": {
+    "SMH": "pending",
+    "SOXX": "pending"
+  }
 }
