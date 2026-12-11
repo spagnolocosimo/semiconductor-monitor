@@ -8776,10 +8776,10 @@
   "price_missing": [],
   "price_checked_at": "2026-12-10T09:55:06.614155+00:00",
   "regular_close_utc": "2026-12-09T21:00:00+00:00",
-  "flow_last_checked_at": "2026-12-11T04:47:19.960543+00:00",
+  "flow_last_checked_at": "2026-12-11T07:37:33.124498+00:00",
   "flow_target": "2026-12-10",
   "flow_status": {
-    "SMH": "pending",
-    "SOXX": "pending"
+    "SMH": "unavailable",
+    "SOXX": "unavailable"
   }
 }
