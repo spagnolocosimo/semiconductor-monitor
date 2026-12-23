@@ -8785,10 +8785,10 @@
   ],
   "price_checked_at": "2026-12-23T01:36:34.326434+00:00",
   "regular_close_utc": "2026-12-22T21:00:00+00:00",
-  "flow_last_checked_at": "2026-12-22T20:51:07.501824+00:00",
-  "flow_target": "2026-12-21",
+  "flow_last_checked_at": "2026-12-23T18:14:01.687511+00:00",
+  "flow_target": "2026-12-22",
   "flow_status": {
-    "SMH": "unavailable",
-    "SOXX": "unavailable"
+    "SMH": "pending",
+    "SOXX": "pending"
   }
 }
