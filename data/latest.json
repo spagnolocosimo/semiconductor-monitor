@@ -1,6 +1,6 @@
 {
-  "generated_at_amsterdam": "2026-12-31 02:51 CET",
-  "price_as_of": "2026-12-29",
+  "generated_at_amsterdam": "2027-01-01 03:00 CET",
+  "price_as_of": "2026-12-30",
   "price_fresh": false,
   "signal": "UNKNOWN",
   "headline": "Fresh prices unavailable",
@@ -8,16 +8,16 @@
   "assets": [
     {
       "ticker": "SMH",
-      "last_close": 444.03,
+      "last_close": 437.14,
       "four_closes": [
         427.03,
         470.61,
         448.65,
-        444.03
+        437.14
       ],
-      "three_week_return": 0.03981,
+      "three_week_return": 0.02368,
       "signal": "YELLOW",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "history": [
         606.56,
         630.6,
@@ -33,13 +33,9 @@
         427.03,
         470.61,
         448.65,
-        444.03
+        437.14
       ],
       "daily_history": [
-        {
-          "date": "2026-03-16",
-          "close": 393.92
-        },
         {
           "date": "2026-03-17",
           "close": 396.88
@@ -835,6 +831,10 @@
         {
           "date": "2026-12-29",
           "close": 444.03
+        },
+        {
+          "date": "2026-12-30",
+          "close": 437.14
         }
       ],
       "weekly_history": [
@@ -1015,23 +1015,23 @@
           "close": 448.65
         },
         {
-          "date": "2026-12-29",
-          "close": 444.03
+          "date": "2026-12-30",
+          "close": 437.14
         }
       ]
     },
     {
       "ticker": "SOXX",
-      "last_close": 139.97,
+      "last_close": 137.82,
       "four_closes": [
         133.75,
         148.74,
         141.76,
-        139.97
+        137.82
       ],
-      "three_week_return": 0.0465,
+      "three_week_return": 0.03043,
       "signal": "YELLOW",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "history": [
         190.8933,
         196.3,
@@ -1047,13 +1047,9 @@
         133.75,
         148.74,
         141.76,
-        139.97
+        137.82
       ],
       "daily_history": [
-        {
-          "date": "2026-03-16",
-          "close": 112.61
-        },
         {
           "date": "2026-03-17",
           "close": 113.4167
@@ -1849,6 +1845,10 @@
         {
           "date": "2026-12-29",
           "close": 139.97
+        },
+        {
+          "date": "2026-12-30",
+          "close": 137.82
         }
       ],
       "weekly_history": [
@@ -2029,23 +2029,23 @@
           "close": 141.76
         },
         {
-          "date": "2026-12-29",
-          "close": 139.97
+          "date": "2026-12-30",
+          "close": 137.82
         }
       ]
     },
     {
       "ticker": "MU",
-      "last_close": 712.35,
+      "last_close": 698.22,
       "four_closes": [
         756.75,
         806.37,
         760.19,
-        712.35
+        698.22
       ],
-      "three_week_return": -0.05867,
+      "three_week_return": -0.07734,
       "signal": "RED",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "history": [
         1082.28,
         1074.89,
@@ -2061,13 +2061,9 @@
         756.75,
         806.37,
         760.19,
-        712.35
+        698.22
       ],
       "daily_history": [
-        {
-          "date": "2026-03-16",
-          "close": 441.8
-        },
         {
           "date": "2026-03-17",
           "close": 461.69
@@ -2863,6 +2859,10 @@
         {
           "date": "2026-12-29",
           "close": 712.35
+        },
+        {
+          "date": "2026-12-30",
+          "close": 698.22
         }
       ],
       "weekly_history": [
@@ -3043,23 +3043,23 @@
           "close": 760.19
         },
         {
-          "date": "2026-12-29",
-          "close": 712.35
+          "date": "2026-12-30",
+          "close": 698.22
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "last_close": 140.11,
+      "last_close": 136.67,
       "four_closes": [
         127.53,
         141.22,
         141.83,
-        140.11
+        136.67
       ],
-      "three_week_return": 0.09864,
+      "three_week_return": 0.07167,
       "signal": "YELLOW",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "history": [
         225.07,
         233.95,
@@ -3075,13 +3075,9 @@
         127.53,
         141.22,
         141.83,
-        140.11
+        136.67
       ],
       "daily_history": [
-        {
-          "date": "2026-03-16",
-          "close": 183.22
-        },
         {
           "date": "2026-03-17",
           "close": 181.93
@@ -3877,6 +3873,10 @@
         {
           "date": "2026-12-29",
           "close": 140.11
+        },
+        {
+          "date": "2026-12-30",
+          "close": 136.67
         }
       ],
       "weekly_history": [
@@ -4057,23 +4057,23 @@
           "close": 141.83
         },
         {
-          "date": "2026-12-29",
-          "close": 140.11
+          "date": "2026-12-30",
+          "close": 136.67
         }
       ]
     },
     {
       "ticker": "TSM",
-      "last_close": 342.59,
+      "last_close": 341.38,
       "four_closes": [
         330.97,
         355.06,
         348.11,
-        342.59
+        341.38
       ],
-      "three_week_return": 0.03511,
+      "three_week_return": 0.03145,
       "signal": "YELLOW",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "history": [
         450.61,
         472.78,
@@ -4089,13 +4089,9 @@
         330.97,
         355.06,
         348.11,
-        342.59
+        341.38
       ],
       "daily_history": [
-        {
-          "date": "2026-03-16",
-          "close": 340.23
-        },
         {
           "date": "2026-03-17",
           "close": 345.98
@@ -4891,6 +4887,10 @@
         {
           "date": "2026-12-29",
           "close": 342.59
+        },
+        {
+          "date": "2026-12-30",
+          "close": 341.38
         }
       ],
       "weekly_history": [
@@ -5071,23 +5071,23 @@
           "close": 348.11
         },
         {
-          "date": "2026-12-29",
-          "close": 342.59
+          "date": "2026-12-30",
+          "close": 341.38
         }
       ]
     },
     {
       "ticker": "ASML",
-      "last_close": 1375.28,
+      "last_close": 1367.67,
       "four_closes": [
         1313.11,
         1434.43,
         1344.54,
-        1375.28
+        1367.67
       ],
-      "three_week_return": 0.04735,
+      "three_week_return": 0.04155,
       "signal": "YELLOW",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "history": [
         1743.9399,
         1867.3101,
@@ -5103,13 +5103,9 @@
         1313.11,
         1434.4301,
         1344.54,
-        1375.28
+        1367.67
       ],
       "daily_history": [
-        {
-          "date": "2026-03-16",
-          "close": 1375.5601
-        },
         {
           "date": "2026-03-17",
           "close": 1389.16
@@ -5905,6 +5901,10 @@
         {
           "date": "2026-12-29",
           "close": 1375.28
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1367.67
         }
       ],
       "weekly_history": [
@@ -6085,23 +6085,23 @@
           "close": 1344.54
         },
         {
-          "date": "2026-12-29",
-          "close": 1375.28
+          "date": "2026-12-30",
+          "close": 1367.67
         }
       ]
     },
     {
       "ticker": "AMAT",
-      "last_close": 298.04,
+      "last_close": 291.13,
       "four_closes": [
         309.87,
         328.26,
         297.52,
-        298.04
+        291.13
       ],
-      "three_week_return": -0.03818,
-      "signal": "YELLOW",
-      "as_of": "2026-12-29",
+      "three_week_return": -0.06048,
+      "signal": "RED",
+      "as_of": "2026-12-30",
       "history": [
         485.0,
         540.04,
@@ -6117,13 +6117,9 @@
         309.87,
         328.26,
         297.52,
-        298.04
+        291.13
       ],
       "daily_history": [
-        {
-          "date": "2026-03-16",
-          "close": 346.18
-        },
         {
           "date": "2026-03-17",
           "close": 352.46
@@ -6919,6 +6915,10 @@
         {
           "date": "2026-12-29",
           "close": 298.04
+        },
+        {
+          "date": "2026-12-30",
+          "close": 291.13
         }
       ],
       "weekly_history": [
@@ -7099,23 +7099,23 @@
           "close": 297.52
         },
         {
-          "date": "2026-12-29",
-          "close": 298.04
+          "date": "2026-12-30",
+          "close": 291.13
         }
       ]
     },
     {
       "ticker": "LRCX",
-      "last_close": 181.22,
+      "last_close": 175.84,
       "four_closes": [
         182.15,
         197.18,
         179.05,
-        181.22
+        175.84
       ],
-      "three_week_return": -0.00511,
+      "three_week_return": -0.03464,
       "signal": "YELLOW",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "history": [
         315.21,
         347.49,
@@ -7131,13 +7131,9 @@
         182.15,
         197.18,
         179.05,
-        181.22
+        175.84
       ],
       "daily_history": [
-        {
-          "date": "2026-03-16",
-          "close": 219.4
-        },
         {
           "date": "2026-03-17",
           "close": 226.47
@@ -7933,6 +7929,10 @@
         {
           "date": "2026-12-29",
           "close": 181.22
+        },
+        {
+          "date": "2026-12-30",
+          "close": 175.84
         }
       ],
       "weekly_history": [
@@ -8113,8 +8113,8 @@
           "close": 179.05
         },
         {
-          "date": "2026-12-29",
-          "close": 181.22
+          "date": "2026-12-30",
+          "close": 175.84
         }
       ]
     }
@@ -8772,7 +8772,7 @@
     "Vanguard Group: One or both information tables missing"
   ],
   "source_note": "Market prices Yahoo Finance; flows ETF.com; dated ARK events third-party; SEC holdings directly parsed when available.",
-  "price_target": "2026-12-30",
+  "price_target": "2026-12-31",
   "price_missing": [
     "SMH",
     "SOXX",
@@ -8783,8 +8783,8 @@
     "AMAT",
     "LRCX"
   ],
-  "price_checked_at": "2026-12-31T01:51:41.211415+00:00",
-  "regular_close_utc": "2026-12-30T21:00:00+00:00",
+  "price_checked_at": "2027-01-01T02:00:09.813294+00:00",
+  "regular_close_utc": "2026-12-31T21:00:00+00:00",
   "flow_last_checked_at": "2026-12-31T21:23:19.035719+00:00",
   "flow_target": "2026-12-31",
   "flow_status": {
